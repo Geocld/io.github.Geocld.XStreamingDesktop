@@ -45,8 +45,8 @@ modules:
       # Build from source
       - type: git
         url: https://github.com/Geocld/XStreamingDesktop
-        tag: v1.10.3
-        commit: 6906a2db5c4e127aefe23e597b8d0ad7000eee5d
+        tag: v1.11.0
+        commit: b9174fbb90c085c6a467a68ca86497e106ede574
         dest: main
       - yarn-sources.json
       - type: inline
